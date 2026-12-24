@@ -58,12 +58,13 @@ git:
   mensagem_commit: "Relatório {AAAA}-{MM}-{DD} {HH}h{MM}{sufixo}"
   tentativas_push: 4
   pastas_permitidas_na_execucao: [relatorios, estado]
-  # dados/ e painel/ são gravados só pelo workflow de coleta de indicadores (05h47), nunca pelo agente
+  # dados/ e painel/ são gravados só pelo workflow de coleta de indicadores, nunca pelo agente
 
 painel_indicadores:
   catalogo: config/indicadores.yaml
   workflow: .github/workflows/coleta-indicadores.yml
-  horario: "05:47"           # antes do briefing das 06h43
+  horario: "06:43"           # disparado pelo briefing ao começar (etapa 1)
+  horario_reserva: "05:47"   # agendamento do GitHub, que costuma atrasar horas; não coleta se o painel do dia já existir
   ultimo: [painel/ultimo-pt.md, painel/ultimo-en.md]
 
 aviso_email:

@@ -95,7 +95,7 @@ Essa é a página 404 do Google: o endereço `/exec` do botão não corresponde 
 
 ### Dashboard da conjuntura (cerca de 5 minutos, depois da página PT/EN)
 
-O mesmo app da Web também mostra o dashboard interativo da conjuntura (`painel/dashboard.html`), com os termômetros e os gráficos desde 2016. O workflow de coleta gera o arquivo todo dia às 05h47; a página sempre mostra a versão mais recente.
+O mesmo app da Web também mostra o dashboard interativo da conjuntura (`painel/dashboard.html`), com os termômetros e os gráficos desde 2016. O workflow de coleta gera o arquivo todo dia, no início do briefing das 06h43; a página sempre mostra a versão mais recente.
 
 1. Abra o GitHub, entre no repositório e abra `integracoes/google-drive/Email.gs`. Clique no botão **Copy raw file** (ícone de duas folhas, no canto direito acima do código).
 2. Abra [script.google.com](https://script.google.com), clique no projeto do briefing e, na barra da esquerda, no arquivo **Email.gs**.

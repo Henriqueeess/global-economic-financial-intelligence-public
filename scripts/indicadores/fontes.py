@@ -168,7 +168,7 @@ def bls(fonte: dict, desde: dt.date, ate: dt.date) -> tuple[Obs, str]:
 def ecb(fonte: dict, desde: dt.date, ate: dt.date) -> tuple[Obs, str]:
     url = (f"https://data-api.ecb.europa.eu/service/data/{fonte['chave']}"
            f"?startPeriod={desde}&endPeriod={ate}&format=csvdata")
-    texto = http_get(url, timeout=120).decode("utf-8")
+    texto = http_get(url, timeout=90, prazo=120).decode("utf-8")
     obs = [(l["TIME_PERIOD"], _num(l["OBS_VALUE"])) for l in csv.DictReader(io.StringIO(texto))]
     conjunto, serie = fonte["chave"].split("/", 1)
     return ([(d, v) for d, v in obs if v is not None],

@@ -1,7 +1,7 @@
 # Scripts
 
 Coletores determinísticos das APIs oficiais e gerador do painel diário (Fase 3). Rodam no GitHub Actions
-(`.github/workflows/coleta-indicadores.yml`), todos os dias às 05h47, antes do briefing.
+(`.github/workflows/coleta-indicadores.yml`), todos os dias, disparado pelo briefing no início da execução das 06h43.
 
 | Arquivo | O que faz |
 | --- | --- |

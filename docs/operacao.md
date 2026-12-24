@@ -40,7 +40,8 @@ Três execuções manuais foram aprovadas em 18/11/2026, e o agendamento foi ati
 
 ## Coleta de indicadores e painel (ativo desde a aprovação do PR)
 
-- Workflow `.github/workflows/coleta-indicadores.yml`, todos os dias às 05h47 (08h47 UTC).
+- Workflow `.github/workflows/coleta-indicadores.yml`, disparado todos os dias pelo próprio briefing, no início da execução das 06h43 (etapa 1). Decisão de 24/12/2026: o agendamento do GitHub rodava com horas de atraso e o painel não ficava pronto a tempo.
+- O agendamento das 05h47 (08h47 UTC) continua como reserva, para os dias em que o briefing não rodar. Se o painel do dia já existir, ele termina sem coletar.
 - Grava `dados/series/`, `dados/curva/` e o painel do dia em `painel/AAAA/MM/AAAA-MM-DD/`; o mais recente fica em [`painel/ultimo-pt.md`](../painel/ultimo-pt.md) e [`painel/ultimo-en.md`](../painel/ultimo-en.md).
 - Para rodar à mão: **Actions → Coleta de indicadores → Run workflow** (marque "backfill" para rebuscar todo o histórico).
 - Chaves gratuitas opcionais (FRED, BLS, Banxico, BC do Chile): **Settings → Secrets and variables → Actions → New repository secret**, com os nomes `FRED_API_KEY`, `BLS_API_KEY`, `BANXICO_TOKEN`, `BCENTRAL_USER` e `BCENTRAL_PASS`. Na coleta seguinte, os indicadores correspondentes saem de "Fora do painel hoje".
@@ -82,7 +83,7 @@ Fontes, temas, parâmetros, instruções e modelos mudam apenas por pull request
 
 ## Cópia pública do código
 
-Decisão de 19/11/2026: o código, as instruções do agente e a documentação ficam visíveis num repositório público separado; relatórios, estado, dados e painel ficam só aqui, que continua privado. Nada muda no briefing das 06h43, na coleta das 05h47, nem no Apps Script, porque todos continuam usando este repositório.
+Decisão de 19/11/2026: o código, as instruções do agente e a documentação ficam visíveis num repositório público separado; relatórios, estado, dados e painel ficam só aqui, que continua privado. Nada muda no briefing das 06h43, na coleta de indicadores, nem no Apps Script, porque todos continuam usando este repositório.
 
 - Workflow `.github/workflows/espelho-publico.yml`: roda a cada mudança de código, instruções ou documentação na `main` (os relatórios e a coleta diária não o disparam) e pode ser rodado à mão em **Actions → Espelho público → Run workflow**.
 - A lista do que vai para o público e as checagens estão em `scripts/espelho/montar.sh`. O `README.md` e a licença (MIT) da versão pública ficam em `publico/`.

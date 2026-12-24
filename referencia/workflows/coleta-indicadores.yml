@@ -1,8 +1,10 @@
 # Coleta diária de indicadores e geração do painel
-# Roda às 05h47 (America/Sao_Paulo; 08h47 UTC), antes do briefing das 06h43.
-# A folga de quase uma hora cobre só atrasos curtos do agendamento do GitHub Actions,
-# que pode adiar ou pular execuções agendadas em horários de fila cheia.
-# O horário fora da hora cheia reduz atrasos da fila do GitHub Actions.
+# Quem dispara todo dia é o próprio briefing, no início da execução das 06h43
+# (etapas/01-configuracao.md, passo 5), por workflow_dispatch, que não passa pela fila
+# de agendamentos do GitHub. O agendamento abaixo (05h47 em America/Sao_Paulo; 08h47 UTC)
+# é só reserva: em dezembro de 2026 ele rodava com 6 horas ou mais de atraso. Quando o
+# painel do dia já existe, a execução agendada termina sem coletar, para não mudar os
+# números que o briefing já citou.
 # Chaves de APIs gratuitas ficam em Settings → Secrets and variables → Actions,
 # nunca em arquivo. Sem a chave, o indicador é pulado e aparece em "Fora do painel hoje".
 # Para rodar à mão: Actions → Coleta de indicadores → Run workflow
@@ -28,7 +30,31 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  checar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      rodar: ${{ steps.painel.outputs.rodar }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Ver se o painel do dia já existe
+        id: painel
+        env:
+          EVENTO: ${{ github.event_name }}
+        run: |
+          pasta="painel/$(TZ=America/Sao_Paulo date +%Y/%m/%Y-%m-%d)"
+          if [ "$EVENTO" = "schedule" ] && [ -f "$pasta/painel-pt.md" ]; then
+            echo "O painel do dia já existe em $pasta; nada a coletar."
+            echo "rodar=nao" >> "$GITHUB_OUTPUT"
+          else
+            echo "rodar=sim" >> "$GITHUB_OUTPUT"
+          fi
+
   coleta:
+    needs: checar
+    if: needs.checar.outputs.rodar == 'sim'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

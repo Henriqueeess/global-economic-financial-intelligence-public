@@ -27,14 +27,14 @@ Gatilho agendado (todos os dias, 06h43 America/Sao_Paulo) ──► 1. Configura
 ## Painel diário de indicadores (aprovado em 18/11/2026)
 
 ```
-05h47  GitHub Actions: coleta-indicadores.yml
+06h43  O briefing dispara o GitHub Actions: coleta-indicadores.yml (reserva: agendamento das 05h47)
        scripts/coletar_series.py ──► dados/series/*.csv  (APIs oficiais, 10 anos de histórico)
                                  ──► dados/curva/tesouro_direto.csv
        scripts/gerar_painel.py   ──► painel/AAAA/MM/AAAA-MM-DD/painel-pt.md e painel-en.md
-06h43  Agente do briefing: lê o painel do dia (etapa 3) e abre a seção 5 com os destaques (etapa 6)
+~06h55 Agente do briefing: lê o painel do dia (etapa 3) e abre a seção 5 com os destaques (etapa 6)
 ```
 
-- A coleta de números é feita por código determinístico, sem IA, e roda mesmo que o briefing falhe.
+- A coleta de números é feita por código determinístico, sem IA, e o agendamento de reserva a roda mesmo que o briefing falhe.
 - Catálogo em `config/indicadores.yaml`; cada linha dos CSV guarda a URL da API de origem.
 - Só dados oficiais abertos são gravados no repositório (BCB, Tesouro, BCE, Eurostat, Tesouro dos EUA, BCRA, INDEC e, com chave gratuita, FRED, BLS, Banxico e BC do Chile). Bolsas ficam fora: os planos gratuitos das APIs de mercado costumam proibir a redistribuição dos dados.
 - Curva de juros brasileira a partir das taxas do Tesouro Direto (títulos sem cupom), com vértices de prazo constante interpolados e inflação implícita.

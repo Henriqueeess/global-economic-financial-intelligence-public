@@ -26,7 +26,7 @@ CAMPOS = ["data_base", "curva", "vencimento", "taxa_compra", "taxa_venda"]
 
 def baixar_curva(cfg: dict, desde: dt.date) -> int:
     """Baixa o arquivo oficial e regrava dados/curva/tesouro_direto.csv. Retorna o nº de linhas."""
-    bruto = http_get(cfg["arquivo_fonte"], timeout=300).decode("latin-1")
+    bruto = http_get(cfg["arquivo_fonte"], timeout=90, prazo=180).decode("latin-1")
     nomes = {v: k for k, v in cfg["titulos"].items()}  # "Tesouro Prefixado" -> "prefixado"
     linhas = []
     for l in csv.DictReader(io.StringIO(bruto), delimiter=";"):
