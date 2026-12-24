@@ -41,7 +41,7 @@ function verificarEEnviar() {
   if (!token) throw new Error('Falta a propriedade GITHUB_TOKEN (Configurações do projeto → Propriedades do script).');
 
   const hora = Number(Utilities.formatDate(new Date(), 'America/Sao_Paulo', 'H'));
-  if (hora < 7) return; // nenhum relatório sai antes das 07h30; poupa a cota do Apps Script
+  if (hora < 7) return; // o e-mail nunca sai antes das 7h; poupa a cota do Apps Script
   const hoje = Utilities.formatDate(new Date(), 'America/Sao_Paulo', 'yyyy-MM-dd');
   const ultimo = props.getProperty('EMAIL_ULTIMO_ENVIADO') || '';
   const pendentes = execucoesDoDia_(token, hoje).filter(function (ex) { return ex.nome > ultimo; });

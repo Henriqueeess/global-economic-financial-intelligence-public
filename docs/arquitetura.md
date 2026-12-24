@@ -3,7 +3,7 @@
 Arquitetura aprovada em 18/11/2026: um pipeline de sete etapas executado por um agente (Claude), guiado por arquivos de configuração versionados neste repositório.
 
 ```
-Gatilho agendado (todos os dias, 07h30 America/Sao_Paulo) ──► 1. Configuração (este repositório)
+Gatilho agendado (todos os dias, 06h43 America/Sao_Paulo) ──► 1. Configuração (este repositório)
                                                             │
                                                             ▼
                                               2. Orquestração (pasta + log + janela)
@@ -31,7 +31,7 @@ Gatilho agendado (todos os dias, 07h30 America/Sao_Paulo) ──► 1. Configura
        scripts/coletar_series.py ──► dados/series/*.csv  (APIs oficiais, 10 anos de histórico)
                                  ──► dados/curva/tesouro_direto.csv
        scripts/gerar_painel.py   ──► painel/AAAA/MM/AAAA-MM-DD/painel-pt.md e painel-en.md
-07h30  Agente do briefing: lê o painel do dia (etapa 3) e abre a seção 5 com os destaques (etapa 6)
+06h43  Agente do briefing: lê o painel do dia (etapa 3) e abre a seção 5 com os destaques (etapa 6)
 ```
 
 - A coleta de números é feita por código determinístico, sem IA, e roda mesmo que o briefing falhe.
@@ -43,7 +43,7 @@ Gatilho agendado (todos os dias, 07h30 America/Sao_Paulo) ──► 1. Configura
 ## Panorama Econômico (aprovado em 19/11/2026)
 
 ```
-07h30  briefing grava relatorios/<execução>/ ──► workflow panorama.yml
+06h43  briefing grava relatorios/<execução>/ ──► workflow panorama.yml
        scripts/gerar_panorama.py ──► panorama/ultimo.html e panorama/AAAA/MM/AAAA-MM-DD.html
        Apps Script: ?pg=panorama (PT) e ?pg=panorama&ed=en (EN); botão no e-mail diário
 ```
@@ -58,7 +58,7 @@ Gatilho agendado (todos os dias, 07h30 America/Sao_Paulo) ──► 1. Configura
 | --- | --- |
 | Repositório | GitHub privado, fonte oficial de configuração e histórico |
 | Entrega | Arquivos Markdown no repositório, em ordem cronológica; e-mail em HTML no Gmail, enviado pelo Apps Script do responsável (o aviso por issue do GitHub foi desligado em 23/11/2026) |
-| Agendamento | Todos os dias, 07h30, America/Sao_Paulo (ativo desde 18/11/2026, após 3 execuções manuais validadas) |
+| Agendamento | Todos os dias, 06h43, America/Sao_Paulo (ativo desde 18/11/2026, após 3 execuções manuais validadas) |
 | Idioma | Instruções e documentação em português; relatórios em inglês e português |
 | Fontes | Apenas gratuitas: APIs públicas, RSS e busca |
 | Mudanças de configuração | Somente por pull request revisado |

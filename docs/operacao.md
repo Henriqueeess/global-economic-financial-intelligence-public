@@ -30,8 +30,9 @@ Três execuções manuais foram aprovadas em 18/11/2026, e o agendamento foi ati
 ## Agendamento (Fase 2, ativo desde 18/11/2026)
 
 - Tarefa agendada do Claude na nuvem, criando uma sessão nova a cada disparo no ambiente `global-economic-financial-intelligence`.
-- Todos os dias, inclusive sábados e domingos, às 07h30 (America/Sao_Paulo). Decisão do responsável em 18/11/2026, substituindo o plano original de segunda a sexta.
-- Expressão: `CRON_TZ=America/Sao_Paulo 30 7 * * *` (na plataforma: `30 10 * * *` em UTC, já que São Paulo não tem horário de verão).
+- Todos os dias, inclusive sábados e domingos, às 06h43 (America/Sao_Paulo), para o e-mail chegar até as 07h30. Decisão do responsável em 24/12/2026; de 18/11 a 24/12/2026 o início era às 07h30. Os fins de semana entraram na decisão de 18/11/2026, substituindo o plano original de segunda a sexta.
+- Conta do horário: em dezembro de 2026 o relatório foi gravado cerca de 11 a 24 minutos depois do início da execução, e o Apps Script verifica a cada 15 minutos.
+- Expressão: `CRON_TZ=America/Sao_Paulo 43 6 * * *` (na plataforma: `43 9 * * *` em UTC, já que São Paulo não tem horário de verão).
 - Cada disparo grava `relatorios/AAAA/MM/AAAA-MM-DD_HHMM/` na `main`, e o Apps Script do responsável envia a edição em português por e-mail no Gmail (ver "E-mail diário em HTML").
 - Enquanto as chaves gratuitas (FRED, BEA, BLS, Banxico, BCentral Chile) não estiverem no ambiente, essas APIs são registradas como `api_falha` no log e os dados são buscados nas páginas oficiais.
 - Sem conectores externos.
@@ -69,7 +70,7 @@ Decisão de 19/11/2026: a edição em português chega como e-mail formatado (re
 
 ## Cópia no Google Drive (NotebookLM)
 
-Decisão de 18/11/2026: os relatórios também vão para a pasta **Briefing Econômico – NotebookLM** no Google Drive, por um Google Apps Script na conta Google do responsável, todos os dias entre 9h e 10h. Dois Google Docs fixos (PT e EN) reúnem os últimos 30 dias e são as fontes ligadas ao NotebookLM; cada relatório também fica na subpasta **Arquivo**. A execução das 07h30 não muda e continua sem conectores. Instalação e manutenção: [`integracoes/google-drive/README.md`](../integracoes/google-drive/README.md).
+Decisão de 18/11/2026: os relatórios também vão para a pasta **Briefing Econômico – NotebookLM** no Google Drive, por um Google Apps Script na conta Google do responsável, todos os dias entre 9h e 10h. Dois Google Docs fixos (PT e EN) reúnem os últimos 30 dias e são as fontes ligadas ao NotebookLM; cada relatório também fica na subpasta **Arquivo**. A execução das 06h43 não muda e continua sem conectores. Instalação e manutenção: [`integracoes/google-drive/README.md`](../integracoes/google-drive/README.md).
 
 ## Onde ler os relatórios
 
@@ -81,7 +82,7 @@ Fontes, temas, parâmetros, instruções e modelos mudam apenas por pull request
 
 ## Cópia pública do código
 
-Decisão de 19/11/2026: o código, as instruções do agente e a documentação ficam visíveis num repositório público separado; relatórios, estado, dados e painel ficam só aqui, que continua privado. Nada muda no briefing das 07h30, na coleta das 05h47, nem no Apps Script, porque todos continuam usando este repositório.
+Decisão de 19/11/2026: o código, as instruções do agente e a documentação ficam visíveis num repositório público separado; relatórios, estado, dados e painel ficam só aqui, que continua privado. Nada muda no briefing das 06h43, na coleta das 05h47, nem no Apps Script, porque todos continuam usando este repositório.
 
 - Workflow `.github/workflows/espelho-publico.yml`: roda a cada mudança de código, instruções ou documentação na `main` (os relatórios e a coleta diária não o disparam) e pode ser rodado à mão em **Actions → Espelho público → Run workflow**.
 - A lista do que vai para o público e as checagens estão em `scripts/espelho/montar.sh`. O `README.md` e a licença (MIT) da versão pública ficam em `publico/`.

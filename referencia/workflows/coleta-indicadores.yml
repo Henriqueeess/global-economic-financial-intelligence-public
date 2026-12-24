@@ -1,6 +1,6 @@
 # Coleta diária de indicadores e geração do painel
-# Roda às 05h47 (America/Sao_Paulo; 08h47 UTC), antes do briefing das 07h30.
-# A folga de quase duas horas cobre os atrasos do agendamento do GitHub Actions,
+# Roda às 05h47 (America/Sao_Paulo; 08h47 UTC), antes do briefing das 06h43.
+# A folga de quase uma hora cobre só atrasos curtos do agendamento do GitHub Actions,
 # que pode adiar ou pular execuções agendadas em horários de fila cheia.
 # O horário fora da hora cheia reduz atrasos da fila do GitHub Actions.
 # Chaves de APIs gratuitas ficam em Settings → Secrets and variables → Actions,

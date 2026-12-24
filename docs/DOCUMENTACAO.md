@@ -40,7 +40,7 @@ Cobertura: economia brasileira, economia internacional (EUA, zona do euro, Reino
 Um agente (Claude) roda na nuvem, lê as regras e configurações deste repositório, pesquisa, verifica e redige o relatório, e grava o resultado aqui mesmo, no GitHub. Não há servidor próprio nem banco de dados: **o repositório é a fonte oficial** de configuração, instruções e histórico.
 
 ```
-07h30 (America/Sao_Paulo)
+06h43 (America/Sao_Paulo)
   └─► Tarefa agendada do Claude, no ambiente global-economic-financial-intelligence
         └─► 7 etapas (configuração → … → entrega)
               └─► commit e push em main: relatorios/AAAA/MM/AAAA-MM-DD_HHMM/
@@ -203,8 +203,8 @@ As execuções rodam no ambiente de nuvem do Claude **`global-economic-financial
 | Item | Valor |
 | --- | --- |
 | Frequência | Todos os dias, inclusive sábados e domingos |
-| Horário | 07h30, America/Sao_Paulo (BRT) |
-| Expressão | `CRON_TZ=America/Sao_Paulo 30 7 * * *` (na plataforma, `30 10 * * *` em UTC, porque São Paulo não tem horário de verão) |
+| Horário | Início às 06h43, America/Sao_Paulo (BRT), para o e-mail chegar até as 07h30 (desde 25/12/2026; antes, início às 07h30) |
+| Expressão | `CRON_TZ=America/Sao_Paulo 43 6 * * *` (na plataforma, `43 9 * * *` em UTC, porque São Paulo não tem horário de verão) |
 | Onde roda | Tarefa agendada do Claude na nuvem; uma sessão nova por disparo, no ambiente `global-economic-financial-intelligence` |
 | Ativado em | 18/11/2026, depois das três execuções manuais validadas (PR #12). A decisão de incluir fins de semana substituiu o plano original de segunda a sexta. |
 | Primeira execução agendada | 19/11/2026, 07h30 |
@@ -283,14 +283,14 @@ Objetivo: levar os relatórios a uma pasta do Google Drive ligada como fonte no 
 
 **Como funciona** (`integracoes/google-drive/`):
 
-- Um **Google Apps Script** na conta Google do responsável roda todos os dias entre 9h e 10h (depois da execução das 07h30), lê as duas edições no GitHub e grava na pasta **Briefing Econômico – NotebookLM**:
+- Um **Google Apps Script** na conta Google do responsável roda todos os dias entre 9h e 10h (depois da execução das 06h43), lê as duas edições no GitHub e grava na pasta **Briefing Econômico – NotebookLM**:
   - `Briefing – últimos 30 dias (PT)` e `Briefing – last 30 days (EN)`: dois Google Docs fixos, reescritos todo dia com os relatórios dos últimos 30 dias, do mais recente ao mais antigo. São esses que se ligam ao NotebookLM.
   - Subpasta `Arquivo`: uma cópia de cada relatório, criada uma vez e nunca alterada.
 - Por que Docs fixos: o NotebookLM não acompanha pastas, mas sincroniza um Google Doc ligado como fonte. Reescrever o mesmo Doc mantém o notebook atualizado sem passo diário.
 
 **Segurança do desenho:**
 
-- A execução das 07h30 continua sem conectores; um texto malicioso numa notícia não tem como alcançar o Drive.
+- A execução das 06h43 continua sem conectores; um texto malicioso numa notícia não tem como alcançar o Drive.
 - O script usa o escopo `drive.file`: só enxerga os arquivos e pastas que ele mesmo criou.
 - O único segredo é um token fine-grained do GitHub, **somente leitura** (Contents: Read-only), restrito a este repositório, guardado nas Propriedades do script, nunca no código nem no repositório.
 
@@ -418,8 +418,8 @@ Fontes, temas, parâmetros, instruções e modelos mudam **apenas por pull reque
 | Repositório | `Henriqueeess/global-economic-financial-intelligence` (privado) |
 | Branch dos relatórios | `main` |
 | Fuso oficial | `America/Sao_Paulo` |
-| Horário | 07h30, todos os dias |
-| Cron | `CRON_TZ=America/Sao_Paulo 30 7 * * *` |
+| Horário | Início às 06h43, todos os dias; e-mail até as 07h30 |
+| Cron | `CRON_TZ=America/Sao_Paulo 43 6 * * *` |
 | Ambiente de nuvem | `global-economic-financial-intelligence` (acesso total à rede) |
 | Janela | 24 h antes do início + temas em andamento |
 | Pasta de saída | `relatorios/AAAA/MM/AAAA-MM-DD_HHMM[-manual][-N]/` |

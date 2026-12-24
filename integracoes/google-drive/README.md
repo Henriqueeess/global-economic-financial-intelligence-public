@@ -4,7 +4,7 @@ Decisão de 18/11/2026: cada relatório também vai para uma pasta do Google Dri
 
 ## Como funciona
 
-Um Google Apps Script, na conta Google do responsável, roda todos os dias entre 9h e 10h (America/Sao_Paulo), depois da execução das 07h30. Ele lê as duas edições no GitHub e grava na pasta **Briefing Econômico – NotebookLM**:
+Um Google Apps Script, na conta Google do responsável, roda todos os dias entre 9h e 10h (America/Sao_Paulo), depois da execução das 06h43. Ele lê as duas edições no GitHub e grava na pasta **Briefing Econômico – NotebookLM**:
 
 | Arquivo | O que é |
 |---|---|
@@ -16,7 +16,7 @@ Por que Docs fixos: o NotebookLM não acompanha pastas (ao escolher uma pasta, e
 
 ## Por que este desenho é seguro
 
-- **A execução das 07h30 continua sem conectores.** Ela lê páginas da internet; um texto malicioso numa notícia não tem como alcançar o Drive, porque essa sessão não tem acesso a ele.
+- **A execução das 06h43 continua sem conectores.** Ela lê páginas da internet; um texto malicioso numa notícia não tem como alcançar o Drive, porque essa sessão não tem acesso a ele.
 - **O acesso ao Drive fica dentro do Google**, na sua conta, e com o escopo `drive.file`: o script só enxerga os arquivos e pastas que ele mesmo criou, e não vê o resto do seu Drive.
 - **O único segredo é um token do GitHub somente leitura**, restrito a este repositório, guardado nas Propriedades do script e nunca no código nem no repositório.
 - O script não executa nada do conteúdo dos relatórios e só acessa `api.github.com`, neste repositório.
@@ -53,7 +53,7 @@ Por que Docs fixos: o NotebookLM não acompanha pastas (ao escolher uma pasta, e
 
 ## E-mail diário em HTML (edição em português)
 
-Decisão de 19/11/2026: o briefing chega também como e-mail formatado no Gmail, com a edição em português. O mesmo projeto do Apps Script envia o e-mail, usando o mesmo token somente leitura; nada muda na execução das 07h30.
+Decisão de 19/11/2026: o briefing chega também como e-mail formatado no Gmail, com a edição em português. O mesmo projeto do Apps Script envia o e-mail, usando o mesmo token somente leitura; nada muda na execução das 06h43.
 
 **O que chega:** assunto com a data e a manchete principal; cabeçalho com o botão **Read in English** (página com troca de idioma, ver abaixo) e o link para a edição no GitHub; o resumo executivo em destaque no topo; a lista das seções; cada notícia num cartão com o tipo de fonte (etiqueta colorida), veículo, data, título original e o botão **Ler na fonte**; tabelas de mercados e agenda em linhas empilhadas, legíveis no celular; seções de análise marcadas como "análise do briefing"; no rodapé, os links para fontes, verificação, paridade e log.
 

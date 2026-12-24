@@ -77,7 +77,7 @@ Parâmetros (janela, fuso, limites) estão em `config/parametros.yaml`. Fontes e
 ## 5. Horário e fuso
 
 - Fuso oficial: `America/Sao_Paulo`. Todos os horários do projeto usam esse fuso.
-- Execução agendada (ativa desde 18/11/2026): todos os dias, inclusive fins de semana, 07h30.
+- Execução agendada (ativa desde 18/11/2026): todos os dias, inclusive fins de semana, início às 06h43, para o e-mail chegar até as 07h30 (horário alterado em 24/12/2026; antes, 07h30).
 - Janela de notícias: 24 horas antes do início da execução, mais os temas em `estado/temas-em-andamento.md`.
 
 ## 6. Em caso de falha

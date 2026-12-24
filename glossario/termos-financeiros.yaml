@@ -118,7 +118,7 @@ termos:
   - termo: Carry Trade
     definicao: Borrowing in a low-yielding currency to invest in a higher-yielding one.
     traducao: Operação de carry trade
-    usado_em: ["2026-11-21"]
+    usado_em: ["2026-11-21", "2026-12-21"]
   - termo: Government Shutdown
     definicao: A halt of non-essential federal services when Congress fails to approve funding.
     traducao: Paralisação do governo (shutdown)
@@ -203,3 +203,579 @@ termos:
     definicao: A company's purchase of its own shares, returning cash to shareholders.
     traducao: Recompra de ações
     usado_em: ["2026-11-25"]
+  - termo: Excess Capacity
+    definicao: Productive capacity well above what demand absorbs, often linked to subsidies and exports at low prices.
+    traducao: Excesso de capacidade (sobrecapacidade)
+    usado_em: ["2026-11-26"]
+  - termo: Revolving Credit
+    definicao: A credit line, such as an unpaid credit-card balance, that rolls over from month to month at high interest.
+    traducao: Crédito rotativo
+    usado_em: ["2026-11-26"]
+  - termo: Neutral Interest Rate
+    definicao: The policy rate that neither stimulates nor restrains economic activity.
+    traducao: Taxa de juros neutra
+    usado_em: ["2026-11-26"]
+  - termo: Administration
+    definicao: In the UK, an insolvency procedure in which administrators run a company while seeking a sale or a break-up.
+    traducao: Administração judicial (recuperação/insolvência no Reino Unido)
+    usado_em: ["2026-11-26"]
+  - termo: Currency Intervention
+    definicao: Purchases or sales of foreign currency by a central bank to influence the exchange rate.
+    traducao: Intervenção cambial
+    usado_em: ["2026-11-26"]
+  - termo: Dovish
+    definicao: Describes a policymaker who leans towards lower interest rates to support growth.
+    traducao: Dovish (inclinado a juros mais baixos; "pomba")
+    usado_em: ["2026-11-27"]
+  - termo: Monetary Financing
+    definicao: Funding of government deficits by the central bank, typically by creating money.
+    traducao: Financiamento monetário (emissão para cobrir o Tesouro)
+    usado_em: ["2026-11-27"]
+  - termo: Holiday-Shortened Session
+    definicao: A trading day with an earlier close because of a public holiday.
+    traducao: Pregão reduzido por feriado
+    usado_em: ["2026-11-27"]
+  - termo: Perceived Inflation
+    definicao: The inflation rate households believe they have experienced, as opposed to the official figure.
+    traducao: Inflação percebida
+    usado_em: ["2026-11-27"]
+  - termo: Direction of Travel
+    definicao: The likely future path of a policy, without a firm commitment on timing.
+    traducao: Direção (sinalização) da política
+    usado_em: ["2026-11-27"]
+  - termo: Repricing
+    definicao: A broad change in the prices or rates at which markets value an asset or policy path, after new information.
+    traducao: Reprecificação
+    usado_em: ["2026-11-28"]
+  - termo: FX Repo Auction
+    definicao: A central bank sale of dollars with a commitment to buy them back later, used to supply temporary liquidity.
+    traducao: Leilão de linha (venda de dólares com recompra)
+    usado_em: ["2026-11-28"]
+  - termo: Goods Trade Deficit
+    definicao: The amount by which a country's imports of goods exceed its exports.
+    traducao: Déficit comercial de bens
+    usado_em: ["2026-11-28"]
+  - termo: Second-Round Effects
+    definicao: Price increases that spread from an initial shock, such as energy, to wages and other prices.
+    traducao: Efeitos de segunda ordem
+    usado_em: ["2026-11-28"]
+  - termo: Lame Duck
+    definicao: A politician still in office whose successor or loss of power is already known, reducing their influence.
+    traducao: Pato manco (governante em fim de mandato, com influência reduzida)
+    usado_em: ["2026-11-28"]
+  - termo: Monetary Easing
+    definicao: A central bank policy of lowering interest rates or adding liquidity to support activity.
+    traducao: Afrouxamento monetário
+    usado_em: ["2026-11-29"]
+  - termo: Bank Failure
+    definicao: The closure of a bank by regulators because it can no longer meet its obligations to depositors.
+    traducao: Quebra bancária
+    usado_em: ["2026-11-29"]
+  - termo: Receiver
+    definicao: The entity appointed to take control of a failed institution and manage or sell its assets and liabilities.
+    traducao: Liquidante (administrador da massa)
+    usado_em: ["2026-11-29"]
+  - termo: Tender Offer
+    definicao: A public offer to buy shares from a company's shareholders, usually at a set price and within a set period.
+    traducao: Oferta pública de aquisição (OPA)
+    usado_em: ["2026-11-29"]
+  - termo: Snap Election
+    definicao: An election called earlier than scheduled.
+    traducao: Eleição antecipada
+    usado_em: ["2026-11-29"]
+  - termo: Purchasing Managers' Index (PMI)
+    definicao: A monthly survey-based indicator of business conditions; readings below 50 signal contraction.
+    traducao: Índice de Gerentes de Compras (PMI)
+    usado_em: ["2026-11-30"]
+  - termo: Block Trade
+    definicao: A large sale or purchase of shares negotiated privately and executed as a single transaction.
+    traducao: Venda em bloco (block trade)
+    usado_em: ["2026-11-30"]
+  - termo: Leverage
+    definicao: The use of debt to finance a company, often measured as net debt divided by Ebitda.
+    traducao: Alavancagem
+    usado_em: ["2026-11-30"]
+  - termo: Fixed-Rate Tariff
+    definicao: An energy contract that locks the unit price for a set period, usually a year or more.
+    traducao: Tarifa fixa
+    usado_em: ["2026-11-30"]
+  - termo: Resolution Authority
+    definicao: The public body empowered to manage the failure of a bank in an orderly way.
+    traducao: Autoridade de resolução
+    usado_em: ["2026-11-30"]
+  - termo: Flash Estimate
+    definicao: An early, preliminary reading of an indicator, published before the complete data set.
+    traducao: Estimativa preliminar (prévia)
+    usado_em: ["2026-12-01"]
+  - termo: Nominal Deficit
+    definicao: The fiscal deficit including interest payments on public debt.
+    traducao: Déficit nominal
+    usado_em: ["2026-12-01"]
+  - termo: Debt Write-Off
+    definicao: A creditor's decision to cancel part of the money owed to it.
+    traducao: Perdão (abatimento) de dívida
+    usado_em: ["2026-12-01"]
+  - termo: Real-Terms Pay Cut
+    definicao: A pay rise smaller than inflation, which reduces purchasing power.
+    traducao: Perda salarial real
+    usado_em: ["2026-12-01"]
+  - termo: Bilateral Swap Arrangement
+    definicao: An agreement between two central banks to exchange currencies to support liquidity.
+    traducao: Acordo bilateral de swap cambial
+    usado_em: ["2026-12-01"]
+  - termo: Profit-Taking
+    definicao: Selling assets after a rise to lock in gains, which tends to push prices down.
+    traducao: Realização de lucros
+    usado_em: ["2026-12-02"]
+  - termo: Job Openings
+    definicao: Positions employers are actively trying to fill, a gauge of labour demand.
+    traducao: Vagas de emprego em aberto
+    usado_em: ["2026-12-02"]
+  - termo: Value Investing
+    definicao: A strategy of buying companies priced below their fundamental worth and holding them for the long term.
+    traducao: Investimento em valor
+    usado_em: ["2026-12-02"]
+  - termo: Remittances
+    definicao: Money sent home by workers living abroad.
+    traducao: Remessas de dinheiro do exterior
+    usado_em: ["2026-12-02"]
+  - termo: Risk Premium
+    definicao: The extra return investors demand to hold a riskier asset.
+    traducao: Prêmio de risco
+    usado_em: ["2026-12-02"]
+  - termo: Producer Prices
+    definicao: Prices received by domestic producers for their output, often a leading signal for consumer inflation.
+    traducao: Preços ao produtor
+    usado_em: ["2026-12-03"]
+  - termo: Downside Bias
+    definicao: A tilt in a forecast indicating that the actual outcome is more likely to come in below the central projection.
+    traducao: Viés de baixa
+    usado_em: ["2026-12-03"]
+  - termo: Spending Trigger
+    definicao: A rule that automatically activates spending restraint when a fiscal indicator crosses a set limit.
+    traducao: Gatilho de gastos
+    usado_em: ["2026-12-03"]
+  - termo: Post-Quantum Cryptography
+    definicao: Encryption methods designed to resist attacks from quantum computers.
+    traducao: Criptografia pós-quântica
+    usado_em: ["2026-12-03"]
+  - termo: Shadow Fleet
+    definicao: Ageing tankers with opaque ownership used to move oil while evading sanctions.
+    traducao: Frota fantasma
+    usado_em: ["2026-12-03"]
+  - termo: Jobless Claims
+    definicao: Weekly applications for unemployment benefits, a proxy for layoffs.
+    traducao: Pedidos de seguro-desemprego
+    usado_em: ["2026-12-04"]
+  - termo: Downside Scenario
+    definicao: An alternative projection that shows what happens if the main risks materialise.
+    traducao: Cenário adverso
+    usado_em: ["2026-12-04"]
+  - termo: Working Capital
+    definicao: Funds a company uses to pay for its day-to-day operations.
+    traducao: Capital de giro
+    usado_em: ["2026-12-04"]
+  - termo: Permitting Reform
+    definicao: Changes to the rules and timelines for approving construction and energy projects.
+    traducao: Reforma do licenciamento
+    usado_em: ["2026-12-04"]
+  - termo: Spending Floor
+    definicao: A legal minimum that the government must spend in an area, such as health or education.
+    traducao: Piso de gastos
+    usado_em: ["2026-12-04"]
+  - termo: Nonfarm Payrolls
+    definicao: The monthly US count of jobs added or lost outside agriculture, published by the Bureau of Labor Statistics.
+    traducao: Payroll (criação de vagas fora do setor agrícola)
+    usado_em: ["2026-12-05"]
+  - termo: Trade Surplus
+    definicao: When a country's exports exceed its imports over a period.
+    traducao: Superávit comercial
+    usado_em: ["2026-12-05"]
+  - termo: Material Weakness
+    definicao: A serious flaw in a company's internal controls over financial reporting.
+    traducao: Fraqueza material (nos controles internos)
+    usado_em: ["2026-12-05"]
+  - termo: Rules of Origin
+    definicao: Criteria that define where a product comes from, to decide whether it gets trade preferences.
+    traducao: Regras de origem
+    usado_em: ["2026-12-05"]
+  - termo: Extended-Hours Trading
+    definicao: Buying and selling shares outside the regular exchange session.
+    traducao: Negociação em horário estendido
+    usado_em: ["2026-12-05"]
+  - termo: Short-Term Spending Bill
+    definicao: A temporary law that funds the government for a limited period while a full budget is negotiated.
+    traducao: Projeto de financiamento temporário
+    usado_em: ["2026-12-06"]
+  - termo: Battery Storage
+    definicao: Systems that store electricity in batteries and release it to the grid when needed.
+    traducao: Armazenamento em baterias
+    usado_em: ["2026-12-06"]
+  - termo: Reserve Purchase Programme
+    definicao: A central bank's scheduled purchases of foreign currency to build up international reserves.
+    traducao: Programa de compra de reservas
+    usado_em: ["2026-12-06"]
+  - termo: Works Council
+    definicao: An elected body that represents employees in negotiations with management inside a company.
+    traducao: Conselho de empresa (comissão de trabalhadores)
+    usado_em: ["2026-12-06"]
+  - termo: Employment Subsidy
+    definicao: A government payment to employers to encourage hiring or keep workers on the payroll.
+    traducao: Subsídio ao emprego
+    usado_em: ["2026-12-06"]
+  - termo: Stagflation
+    definicao: A combination of economic stagnation and high inflation.
+    traducao: Estagflação
+    usado_em: ["2026-12-07"]
+  - termo: Fixed Investment
+    definicao: Spending on buildings, machinery and equipment that will be used for production over several years.
+    traducao: Investimento fixo
+    usado_em: ["2026-12-07"]
+  - termo: Naval Blockade
+    definicao: The use of naval forces to stop ships from entering or leaving a country's ports.
+    traducao: Bloqueio naval
+    usado_em: ["2026-12-07"]
+  - termo: Minority Government
+    definicao: A government that does not hold a majority of seats in parliament on its own.
+    traducao: Governo minoritário
+    usado_em: ["2026-12-07"]
+  - termo: Changes in Inventories
+    definicao: The variation in companies' stocks of goods, counted as part of investment in GDP.
+    traducao: Variação de estoques
+    usado_em: ["2026-12-07"]
+  - termo: Expenditure Cap
+    definicao: A legal limit on how much government spending can grow.
+    traducao: Teto de gastos
+    usado_em: ["2026-12-08"]
+  - termo: Tax-Exempt Securities
+    definicao: Investments whose returns are not subject to income tax.
+    traducao: Títulos isentos
+    usado_em: ["2026-12-08"]
+  - termo: Industrial Production
+    definicao: The output of factories, mines and utilities, measured in real terms.
+    traducao: Produção industrial
+    usado_em: ["2026-12-08"]
+  - termo: Minimum Wage
+    definicao: The lowest pay that employers are legally allowed to pay workers.
+    traducao: Salário mínimo
+    usado_em: ["2026-12-08"]
+  - termo: Customs Union
+    definicao: A trade bloc with free internal trade and a common external tariff.
+    traducao: União aduaneira
+    usado_em: ["2026-12-08"]
+  - termo: Dot Plot
+    definicao: A Fed chart showing each official's projection for the policy rate.
+    traducao: Gráfico de pontos
+    usado_em: ["2026-12-09"]
+  - termo: Stopgap Funding Bill
+    definicao: A temporary law that keeps the government funded while a full budget is negotiated.
+    traducao: Projeto de prorrogação temporária de verbas
+    usado_em: ["2026-12-09"]
+  - termo: Fast-Track Procedure
+    definicao: A legislative shortcut that lets a bill skip committees and go straight to a floor vote.
+    traducao: Regime de urgência
+    usado_em: ["2026-12-09"]
+  - termo: Central Bank Charter
+    definicao: The law that sets a central bank's mission, powers and limits.
+    traducao: Carta orgânica do banco central
+    usado_em: ["2026-12-09"]
+  - termo: Price Stability
+    definicao: Keeping inflation low and steady so that money keeps its value.
+    traducao: Estabilidade de preços
+    usado_em: ["2026-12-09"]
+  - termo: Net Withdrawal
+    definicao: When money taken out of an account or fund exceeds the money put in.
+    traducao: Retirada líquida
+    usado_em: ["2026-12-10"]
+  - termo: Negative Outlook
+    definicao: A rating agency's signal that a credit rating is more likely to be cut than raised.
+    traducao: Perspectiva negativa
+    usado_em: ["2026-12-10"]
+  - termo: Compliance Gap
+    definicao: The difference between the tax that should be collected and what is actually paid.
+    traducao: Hiato de conformidade
+    usado_em: ["2026-12-10"]
+  - termo: Capacity Utilization
+    definicao: The share of an economy's or industry's productive capacity that is being used.
+    traducao: Utilização da capacidade instalada
+    usado_em: ["2026-12-10"]
+  - termo: Confidence Vote
+    definicao: A parliamentary vote that decides whether a government can take or keep office.
+    traducao: Voto de confiança
+    usado_em: ["2026-12-10"]
+  - termo: Risk Aversion
+    definicao: Investors' preference for safer assets when uncertainty rises, leading them to sell riskier ones.
+    traducao: Aversão ao risco
+    usado_em: ["2026-12-11"]
+  - termo: Output Gap
+    definicao: The difference between an economy's actual output and its potential output.
+    traducao: Hiato do produto
+    usado_em: ["2026-12-11"]
+  - termo: Core Inflation
+    definicao: Inflation that excludes volatile items such as food and energy.
+    traducao: Núcleo da inflação
+    usado_em: ["2026-12-11"]
+  - termo: Trade Truce
+    definicao: A temporary agreement between countries to stop escalating tariffs and trade restrictions.
+    traducao: Trégua comercial
+    usado_em: ["2026-12-11"]
+  - termo: Debt-to-GDP Ratio
+    definicao: A country's public debt measured as a share of its gross domestic product.
+    traducao: Relação dívida/PIB
+    usado_em: ["2026-12-11"]
+  - termo: Tolerance Band
+    definicao: The range around an inflation target within which inflation is considered on target.
+    traducao: Intervalo de tolerância
+    usado_em: ["2026-12-12"]
+  - termo: Stand-Alone Credit Profile
+    definicao: A rating agency's view of a bank's creditworthiness before any expected government or group support.
+    traducao: Perfil de crédito individual
+    usado_em: ["2026-12-12"]
+  - termo: Digital Services Tax
+    definicao: A levy on the revenue that large technology companies earn from digital services in a country.
+    traducao: Imposto sobre serviços digitais
+    usado_em: ["2026-12-12"]
+  - termo: Cost Pass-Through
+    definicao: When companies transfer higher costs to customers through higher prices.
+    traducao: Repasse de custos
+    usado_em: ["2026-12-12"]
+  - termo: Thin Liquidity
+    definicao: Market conditions with few trades, which can amplify price moves.
+    traducao: Baixa liquidez
+    usado_em: ["2026-12-12"]
+  - termo: Caretaker Government
+    definicao: A government that stays in office with limited powers after resigning, until a new one is formed.
+    traducao: Governo interino
+    usado_em: ["2026-12-13"]
+  - termo: Fiscal Dominance
+    definicao: A situation in which the government's financing needs constrain the central bank's monetary policy.
+    traducao: Dominância fiscal
+    usado_em: ["2026-12-13"]
+  - termo: Price-to-Book Ratio
+    definicao: The market price of an asset or fund compared with its book (net asset) value.
+    traducao: Preço sobre valor patrimonial (P/VP)
+    usado_em: ["2026-12-13"]
+  - termo: Free Trade Agreement
+    definicao: A treaty that cuts or removes tariffs and other barriers between countries.
+    traducao: Acordo de livre comércio
+    usado_em: ["2026-12-13"]
+  - termo: Off-Budget Spending
+    definicao: Expenditure that is not counted under the main fiscal limit or budget rule.
+    traducao: Despesa fora do limite do arcabouço
+    usado_em: ["2026-12-13"]
+  - termo: Diffusion Index
+    definicao: An index built by subtracting the share of negative answers from the share of positive ones in a survey.
+    traducao: Índice de difusão
+    usado_em: ["2026-12-14"]
+  - termo: Veto Override
+    definicao: A legislative vote that overturns a head of government's veto.
+    traducao: Derrubada de veto
+    usado_em: ["2026-12-14"]
+  - termo: Price Target
+    definicao: The share price an analyst expects a stock to reach within a set period.
+    traducao: Preço-alvo
+    usado_em: ["2026-12-14"]
+  - termo: Interest Rate Cap
+    definicao: A legal ceiling on the interest rate lenders may charge.
+    traducao: Teto de juros
+    usado_em: ["2026-12-14"]
+  - termo: Divestiture
+    definicao: The sale of a business, asset or unit by a company.
+    traducao: Desinvestimento (venda de ativos)
+    usado_em: ["2026-12-14"]
+  - termo: Lock-Up Period
+    definicao: A period after an IPO during which existing shareholders agree not to sell their shares.
+    traducao: Período de lock-up (restrição de venda)
+    usado_em: ["2026-12-15"]
+  - termo: Real Wage Squeeze
+    definicao: A period in which pay rises less than prices, so purchasing power stalls or falls.
+    traducao: Arrocho do salário real
+    usado_em: ["2026-12-15"]
+  - termo: Baseline Tariff
+    definicao: A minimum tariff rate applied to a country's goods, on top of which other duties may apply.
+    traducao: Tarifa-base
+    usado_em: ["2026-12-15"]
+  - termo: Interim Trade Agreement
+    definicao: A provisional trade deal that settles some issues while a fuller agreement is negotiated.
+    traducao: Acordo comercial provisório
+    usado_em: ["2026-12-15"]
+  - termo: Mis-Selling
+    definicao: Selling a financial product that is unsuitable or misrepresented to the customer.
+    traducao: Venda inadequada (venda abusiva)
+    usado_em: ["2026-12-15"]
+  - termo: Unanchored Expectations
+    definicao: Inflation expectations that have drifted away from the central bank's target and no longer respond to it.
+    traducao: Expectativas desancoradas
+    usado_em: ["2026-12-16"]
+  - termo: Hawkish Surprise
+    definicao: A central bank decision tighter than markets expected.
+    traducao: Surpresa de aperto (surpresa "hawkish")
+    usado_em: ["2026-12-16"]
+  - termo: Waiver
+    definicao: Formal permission to miss a condition or target without penalty.
+    traducao: Dispensa (perdão de meta)
+    usado_em: ["2026-12-16"]
+  - termo: Swap Line
+    definicao: An agreement between two central banks or treasuries to exchange currencies, used as a liquidity backstop.
+    traducao: Linha de swap cambial
+    usado_em: ["2026-12-16"]
+  - termo: Flash PMI
+    definicao: The preliminary purchasing managers' index, released before the final reading of the month.
+    traducao: PMI preliminar (prévia do PMI)
+    usado_em: ["2026-12-16"]
+  - termo: Knife-Edge Decision
+    definicao: A decision so finely balanced that it could go either way.
+    traducao: Decisão apertada (indefinida até o fim)
+    usado_em: ["2026-12-17"]
+  - termo: Export Duty
+    definicao: A tax charged on goods when they leave the country.
+    traducao: Imposto de exportação
+    usado_em: ["2026-12-17"]
+  - termo: Ex-Ante Regulation
+    definicao: Rules imposed in advance to prevent harmful conduct, rather than punishing it afterwards.
+    traducao: Regulação ex-ante (preventiva)
+    usado_em: ["2026-12-17"]
+  - termo: Third Party
+    definicao: A country that joins a trade dispute to follow it and present its views, without being a direct party.
+    traducao: Terceira parte interessada
+    usado_em: ["2026-12-17"]
+  - termo: Flow of Funds
+    definicao: Statistics that track financial assets and liabilities across sectors of the economy.
+    traducao: Contas de fluxo de fundos (contas financeiras)
+    usado_em: ["2026-12-17"]
+  - termo: Split Vote
+    definicao: A decision in which members of a committee vote in different directions.
+    traducao: Votação dividida
+    usado_em: ["2026-12-18"]
+  - termo: Back-to-Back Increase
+    definicao: Raising interest rates at two consecutive meetings.
+    traducao: Alta em reuniões consecutivas
+    usado_em: ["2026-12-18"]
+  - termo: Statistical Carry-Over
+    definicao: The effect of the level of activity at the end of one year on the annual growth rate of the next.
+    traducao: Carregamento estatístico
+    usado_em: ["2026-12-18"]
+  - termo: Wage Tracker
+    definicao: An indicator that follows wage growth agreed in collective bargaining.
+    traducao: Monitor de salários
+    usado_em: ["2026-12-18"]
+  - termo: Anti-Money Laundering (AML)
+    definicao: Rules and controls that stop criminals from disguising illegal money as legitimate.
+    traducao: Prevenção à lavagem de dinheiro (PLD)
+    usado_em: ["2026-12-18"]
+  - termo: Current Account Deficit
+    definicao: When a country's payments abroad for goods, services, income and transfers exceed what it receives.
+    traducao: Déficit em transações correntes
+    usado_em: ["2026-12-19"]
+  - termo: Annual Borrowing Plan
+    definicao: The Treasury's yearly guide to how much debt it will issue and with what mix of bonds.
+    traducao: Plano Anual de Financiamento (PAF)
+    usado_em: ["2026-12-19"]
+  - termo: Binding Precedent
+    definicao: A court ruling that lower courts and public bodies are required to follow.
+    traducao: Súmula vinculante
+    usado_em: ["2026-12-19"]
+  - termo: Options Expiry
+    definicao: The date on which options contracts end, often bringing extra volatility.
+    traducao: Vencimento de opções
+    usado_em: ["2026-12-19"]
+  - termo: Liquidity Line
+    definicao: A credit facility that gives a bank access to cash to meet short-term needs.
+    traducao: Linha de liquidez
+    usado_em: ["2026-12-19"]
+  - termo: Phase-in Period
+    definicao: A transition period during which new rules are applied gradually or tested before taking full effect.
+    traducao: Período de transição (fase de testes)
+    usado_em: ["2026-12-20"]
+  - termo: Earmarks
+    definicao: Budget funds that lawmakers direct to specific projects or regions.
+    traducao: Emendas parlamentares
+    usado_em: ["2026-12-20"]
+  - termo: Deleveraging
+    definicao: Reducing a company's debt, often by selling assets.
+    traducao: Desalavancagem
+    usado_em: ["2026-12-20"]
+  - termo: Strategic Investor
+    definicao: A buyer that acquires a company to strengthen its own business, rather than for a purely financial return.
+    traducao: Investidor estratégico
+    usado_em: ["2026-12-20"]
+  - termo: Freedom of Navigation
+    definicao: The principle that commercial ships can sail international and coastal waters without interference.
+    traducao: Liberdade de navegação
+    usado_em: ["2026-12-20"]
+  - termo: Systemic Risk
+    definicao: The risk that problems at one institution or market spread to the whole financial system.
+    traducao: Risco sistêmico
+    usado_em: ["2026-12-21"]
+  - termo: Central Counterparty
+    definicao: An entity that stands between buyers and sellers and guarantees the settlement of trades.
+    traducao: Contraparte central
+    usado_em: ["2026-12-21"]
+  - termo: Lender of Last Resort
+    definicao: An institution, usually the central bank, that provides liquidity when no other source is available.
+    traducao: Emprestador de última instância
+    usado_em: ["2026-12-21"]
+  - termo: Debt Buyback
+    definicao: When a borrower repurchases its own bonds, often at a discount to face value.
+    traducao: Recompra de dívida
+    usado_em: ["2026-12-21"]
+  - termo: Supply Shock
+    definicao: A sudden event that changes the availability or cost of goods and moves prices.
+    traducao: Choque de oferta
+    usado_em: ["2026-12-22"]
+  - termo: Capital Buffer
+    definicao: Extra capital that banks hold above the minimum to absorb losses in bad times.
+    traducao: Colchão de capital
+    usado_em: ["2026-12-22"]
+  - termo: Countermeasures
+    definicao: Actions taken by a country in response to another country's measures.
+    traducao: Contramedidas
+    usado_em: ["2026-12-22"]
+  - termo: Debt Interest
+    definicao: The interest a government or company pays on the money it has borrowed.
+    traducao: Juros da dívida
+    usado_em: ["2026-12-22"]
+  - termo: Takeover Offer
+    definicao: A proposal to buy control of a company, usually at a set price per share.
+    traducao: Oferta de aquisição
+    usado_em: ["2026-12-22"]
+  - termo: Consumer Confidence
+    definicao: A measure of how optimistic households feel about the economy and their own finances.
+    traducao: Confiança do consumidor
+    usado_em: ["2026-12-23"]
+  - termo: Credit Rating Downgrade
+    definicao: A cut in the grade an agency gives to a borrower's ability to repay its debt.
+    traducao: Rebaixamento da nota de crédito
+    usado_em: ["2026-12-23"]
+  - termo: Rare Earths
+    definicao: A group of metals used in magnets, electronics and defence equipment.
+    traducao: Terras raras
+    usado_em: ["2026-12-23"]
+  - termo: Labour Productivity
+    definicao: The amount of output produced per hour worked.
+    traducao: Produtividade do trabalho
+    usado_em: ["2026-12-23"]
+  - termo: Free Float
+    definicao: The share of a company's stock that is available for the public to trade.
+    traducao: Ações em livre circulação
+    usado_em: ["2026-12-23"]
+  - termo: Exchange Offer
+    definicao: A proposal to swap one security for another, such as a subsidiary's shares for the parent company's.
+    traducao: Oferta de permuta
+    usado_em: ["2026-12-24"]
+  - termo: Durable Goods Orders
+    definicao: New orders placed with manufacturers for products meant to last three years or more.
+    traducao: Encomendas de bens duráveis
+    usado_em: ["2026-12-24"]
+  - termo: Underlying Services
+    definicao: A measure of services inflation that leaves out the most volatile items.
+    traducao: Serviços subjacentes
+    usado_em: ["2026-12-24"]
+  - termo: Minority Shareholders
+    definicao: Investors who own shares in a company but do not control it.
+    traducao: Acionistas minoritários
+    usado_em: ["2026-12-24"]
+  - termo: Bond Issuance
+    definicao: The sale of new debt securities to investors to raise money.
+    traducao: Emissão de títulos
+    usado_em: ["2026-12-24"]

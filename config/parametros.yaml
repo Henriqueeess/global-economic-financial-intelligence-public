@@ -9,8 +9,8 @@ fuso_horario: America/Sao_Paulo
 agendamento:
   ativo: true               # ativado em 18/11/2026, após 3 execuções manuais validadas
   dias: [domingo, segunda, terca, quarta, quinta, sexta, sabado]   # todos os dias (decisão de 18/11/2026)
-  horario: "07:30"
-  cron: "CRON_TZ=America/Sao_Paulo 30 7 * * *"
+  horario: "06:43"           # início; o e-mail deve chegar até as 07h30 (decisão de 24/12/2026)
+  cron: "CRON_TZ=America/Sao_Paulo 43 6 * * *"
 
 janela_noticias:
   horas: 24                 # publicações das últimas 24 horas antes do início da execução
@@ -63,7 +63,7 @@ git:
 painel_indicadores:
   catalogo: config/indicadores.yaml
   workflow: .github/workflows/coleta-indicadores.yml
-  horario: "06:47"           # antes do briefing das 07h30
+  horario: "05:47"           # antes do briefing das 06h43
   ultimo: [painel/ultimo-pt.md, painel/ultimo-en.md]
 
 aviso_email:
